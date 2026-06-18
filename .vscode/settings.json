@@ -1,0 +1,6 @@
+{
+  "files.associations": {
+    "**/src/**/*.js": "javascriptreact",
+    "**/src/**/helpers/*.js": "javascript"
+  }
+}
